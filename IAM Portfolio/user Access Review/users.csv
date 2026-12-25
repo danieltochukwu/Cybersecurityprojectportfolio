@@ -1,0 +1,8 @@
+username,department,role,employment_status,account_status,mfa_enabled,last_login
+aokafor,Finance,user,active,enabled,yes,2026-12-18
+bmusa,IT,admin,active,enabled,yes,2026-12-22
+cnwosu,Sales,user,left,enabled,yes,2026-10-02
+dbello,HR,user,active,enabled,no,2026-12-15
+eeze,Marketing,admin,active,enabled,no,2026-12-20
+fadeyemi,Finance,user,active,enabled,yes,2026-07-11
+gibrahim,IT,user,left,disabled,no,2026-05-30

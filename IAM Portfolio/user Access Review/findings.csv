@@ -1,0 +1,6 @@
+username,risk,finding,recommended_action
+cnwosu,High,Leaver still has an enabled account,Disable the account
+eeze,High,MFA is not enabled,Enforce MFA
+eeze,High,Admin rights outside IT,Confirm the need or remove admin rights
+dbello,Medium,MFA is not enabled,Enforce MFA
+fadeyemi,Medium,Inactive for over 90 days,"Confirm with manager, then disable"
